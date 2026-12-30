@@ -11,7 +11,7 @@ import { cn } from "@/utils/cn";
 const BRAND_PHOTO: Photo = {
   id: 7546776,
   room: "Varanda",
-  alt: "Varanda residencial coberta com sofá e mesa, voltada para o jardim",
+  alt: "Varanda residencial coberta com mesa de jantar e poltronas, voltada para o gramado",
 };
 
 const SERVICES = [

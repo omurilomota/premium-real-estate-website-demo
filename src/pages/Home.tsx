@@ -13,19 +13,19 @@ import { useSeo } from "@/lib/seo";
 import { cn } from "@/utils/cn";
 
 const HERO_PHOTO: Photo = {
-  id: 38954516,
+  id: 16357628,
   room: "Fachada",
-  alt: "Fachada de casa colonial com palmeiras em Natal, Brasil, durante o dia",
+  alt: "Casa com jardim e árvores frondosas, cenário representativo do interior paulista",
 };
 const BUY_PHOTO: Photo = {
-  id: 40536058,
+  id: 39100572,
   room: "Fachada",
-  alt: "Bela fachada amarela de casa com arquitetura tradicional em Alfredo Wagner, Santa Catarina",
+  alt: "Casa com telhas vermelhas e fachada clara típica do interior de São Paulo",
 };
 const RENT_PHOTO: Photo = {
-  id: 30628747,
-  room: "Cozinha",
-  alt: "Cozinha com elementos de madeira e decoração moderna no Espírito Santo, Brasil",
+  id: 28542159,
+  room: "Sala de estar",
+  alt: "Sala de estar iluminada com sofá e janelas amplas",
 };
 
 const OWNER_STEPS = [
