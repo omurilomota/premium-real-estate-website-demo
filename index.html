@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#14181b" />
+
+    <title>Imobiliária Lua Sol · Imóveis em Junqueirópolis/SP</title>
+    <meta
+      name="description"
+      content="Demonstração conceitual do novo site da Imobiliária Lua Sol, de Junqueirópolis/SP: imóveis para comprar e alugar, atendimento próximo e regional desde 2000. Anúncios fictícios, apenas para ilustrar a experiência."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Imobiliária Lua Sol" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Imobiliária Lua Sol · Imóveis em Junqueirópolis/SP" />
+    <meta
+      property="og:description"
+      content="Compra, venda e locação em Junqueirópolis e região. Demonstração conceitual do novo site da Imobiliária Lua Sol — anúncios fictícios."
+    />
+    <meta
+      property="og:image"
+      content="https://images.pexels.com/photos/13752348/pexels-photo-13752348.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314181b'/%3E%3Cg transform='translate(9 13) scale(0.86)'%3E%3Cpath d='M16.06 9.58A16 16 0 1 1 16.06 38.42A14.5 14.5 0 0 0 16.06 9.58Z' fill='%23faf8f4'/%3E%3Cpath d='M49 20.5l5-1.5M50.5 27h4.5M49 33.5l4.5 1.8' stroke='%23e3a33f' stroke-width='3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.pexels.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateAgent",
+        "name": "Imobiliária Lua Sol",
+        "telephone": "+55-18-3841-1132",
+        "foundingDate": "2000",
+        "areaServed": "Junqueirópolis, SP",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua General Osório, 729",
+          "addressLocality": "Junqueirópolis",
+          "addressRegion": "SP",
+          "postalCode": "17890-000",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
+
+    <!--
+      Antecipação do LCP: apenas na rota inicial, inicia o download da imagem
+      do hero antes de o app ser interpretado. Nas demais rotas (links
+      compartilhados de imóvel, catálogo) nada é baixado antecipadamente.
+      A lista de candidatos é idêntica à do <img> do hero.
+    -->
+    <script>
+      (function () {
+        var hash = window.location.hash;
+        if (hash && hash !== "#/" && hash.indexOf("#/?") !== 0) return;
+        var base =
+          "https://images.pexels.com/photos/13752348/pexels-photo-13752348.jpeg?auto=compress&cs=tinysrgb&fm=webp&w=";
+        var link = document.createElement("link");
+        link.setAttribute("rel", "preload");
+        link.setAttribute("as", "image");
+        link.setAttribute("fetchpriority", "high");
+        link.href = base + "1080";
+        link.setAttribute(
+          "imagesrcset",
+          base + "768 768w, " + base + "1080 1080w, " + base + "1440 1440w, " + base + "1920 1920w"
+        );
+        link.setAttribute("imagesizes", "100vw");
+        document.head.appendChild(link);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: sans-serif">
+        Esta demonstração de site precisa de JavaScript para ser exibida. Para falar com a
+        Imobiliária Lua Sol, ligue para (18) 3841-1132.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
